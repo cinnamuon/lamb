@@ -88,3 +88,13 @@ Work-through:
                                                     [=======] (brackets excluded)
 
 ```
+
+```
+note for later
+
+in a full evaluation, many beta-reductions may be needed to get a desired answer
+
+an "evaluate" function can be made that repeatedly makes beta reductions
+IF the resultant statement is DIFFERENT to the input statement, the statement as a whole got reduced and therefore there may be more to reduce
+IF the resultant statement is the SAME to the input statement, nothing has happened, no further reductions will make a difference, so the statement can be considered completely reduced and that can be returned as the evaluated statement
+```
